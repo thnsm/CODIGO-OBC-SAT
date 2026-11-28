@@ -1,0 +1,10 @@
+# Arquivos temporarios de build / IDE / SO
+build/
+*.bin
+*.elf
+*.map
+.vscode/
+.DS_Store
+Thumbs.db
+*~
+*.swp
